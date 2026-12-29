@@ -1,0 +1,8 @@
+{
+  "name": "synastry-aspect-orbs-reference",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ptolemaic inter-chart synastry aspect angle calculator and standard orb tolerance table.",
+  "main": "src/aspects.mjs",
+  "license": "MIT"
+}

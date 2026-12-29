@@ -1,0 +1,34 @@
+{
+  "majorAspects": [
+    {
+      "name": "Conjunction",
+      "angle": 0,
+      "defaultOrbDeg": 8,
+      "nature": "Fusion / intensity"
+    },
+    {
+      "name": "Sextile",
+      "angle": 60,
+      "defaultOrbDeg": 5,
+      "nature": "Cooperative flow"
+    },
+    {
+      "name": "Square",
+      "angle": 90,
+      "defaultOrbDeg": 7,
+      "nature": "Dynamic friction"
+    },
+    {
+      "name": "Trine",
+      "angle": 120,
+      "defaultOrbDeg": 7,
+      "nature": "Ease / harmony"
+    },
+    {
+      "name": "Opposition",
+      "angle": 180,
+      "defaultOrbDeg": 8,
+      "nature": "Polarity / projection"
+    }
+  ]
+}
